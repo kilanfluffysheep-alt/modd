@@ -1,0 +1,7 @@
+spriteType = {
+	
+	spriteType = {
+		name = "GFX_portrait_RIE_juan_leader"
+		texturefile = "gfx/leaders/RIE/colonial_morocco_leader.tga"
+	}
+}

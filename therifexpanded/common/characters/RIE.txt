@@ -1,0 +1,16 @@
+character = {
+	RIE_juan_leader = {
+        name = RIE_juan_leader
+        portraits = {
+            civilian = {
+                large = "GFX_portrait_RIE_juan_leader"
+            }
+        }
+        country_leader = {
+            ideology = ooligarchism
+            traits = { autocratic_imperialist }
+            desc = RIE_juan_leader_desc
+        }
+    }
+}
+
